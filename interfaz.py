@@ -76,3 +76,4 @@ class VentanaLogin:
             "Bienvenido",
             f"Datos recibidos correctamente.\n{usuario}"
         )
+        
